@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matiwos Teferi | Full-Stack Developer</title>
+
+  <!-- Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css?v=7">
+
+  <!-- Model Viewer -->
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loader">
+    <div class="scanner"></div>
+    <div class="loading-text">INITIALIZING SYSTEM...</div>
+  </div>
+
+  <!-- Fixed UI Elements -->
+  <nav class="fixed-nav">
+    <div class="logo">MATIWOS</div>
+    <div class="progress-bar-container">
+      <div class="progress-bar"></div>
+    </div>
+    <div class="nav-links">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About Me</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#portfolio" class="nav-link">My Projects</a>
+      <a href="#contact" class="glitch-btn">CONTACT_ME</a>
+    </div>
+  </nav>
+
+  <!-- Background Elements -->
+  <div class="stars"></div>
+  <div class="grid-floor"></div>
+
+  <!-- Vertical Scroll Wrapper -->
+  <div class="vertical-container">
+
+    <!-- SECTION 1: HERO -->
+    <section class="panel hero-section" id="home">
+      <div class="hero-content">
+        <img src="https://github.com/metthew-t.png" alt="Matiwos Teferi" class="profile-photo">
+        <h1 class="glitch" data-text="MATIWOS TEFERI">MATIWOS TEFERI</h1>
+        <h2 class="subtitle">FULL-STACK DEVELOPER</h2>
+        <p class="bio-text">
+          Crafting digital experiences from front-end to back-end. <br>
+          Specializing in modern web technologies and basic scalable solutions.
+        </p>
+        <div class="cta-group">
+          <a href="https://flowcv.com/resume/9c9sqeejwcwg" class="neon-btn">DOWNLOAD CV</a>
+          <a href="#skills" class="neon-btn secondary">EXPLORE <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="hero-model">
+        <!-- CSS 3D CYBER CUBE (Reliable Fallback) -->
+        <div class="cyber-cube-container">
+          <div class="cyber-cube">
+            <div class="face front">MATIWOS</div>
+            <div class="face back">HTML</div>
+            <div class="face right">JS</div>
+            <div class="face left">CSS</div>
+            <div class="face top">Java</div>
+            <div class="face bottom">Python</div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>SCROLL DOWN TO EXPLORE</span>
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT / BIO -->
+    <section class="panel about-section" id="about">
+      <div class="panel-title">
+        <span>01</span>
+        <h3>PROFILE_DATA</h3>
+      </div>
+      <div class="cards-container">
+        <div class="glass-card">
+          <i class="fas fa-user-astronaut"></i>
+          <h4>Who Am I?</h4>
+          <p>Understanding life, seeking truth, and valuing honesty. Passionate about music, sports, and travels.</p>
+        </div>
+        <div class="glass-card">
+          <i class="fas fa-code"></i>
+          <h4>Work Ethic</h4>
+          <p>Responsible, analytical, and detail-oriented. I focus on comprehensive problem solving and team
+            communication.</p>
+        </div>
+        <div class="glass-card">
+          <i class="fas fa-users"></i>
+          <h4>Relationships</h4>
+          <p>I value listening and practicing patience. Learning new languages and connecting with diverse people is my
+            joy.</p>
+        </div>
+        <div class="glass-card">
+          <i class="fas fa-graduation-cap"></i>
+          <h4>The Student</h4>
+          <p>Self-directed learner always open to new knowledge. Networking and continuous improvement are my pillars.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SKILLS -->
+    <section class="panel skills-section" id="skills">
+      <div class="panel-title">
+        <span>02</span>
+        <h3>SYSTEM_CAPABILITIES</h3>
+      </div>
+
+      <div class="skills-content">
+        <!-- Frontend Skills -->
+        <div class="skill-category">
+          <h4 class="category-title"><i class="fas fa-laptop-code"></i> FRONT-END</h4>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fab fa-html5"></i> HTML5</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fab fa-css3-alt"></i> CSS3 / SASS</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fab fa-js"></i> JavaScript</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="80"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fab fa-bootstrap"></i> Bootstrap</span>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="75"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fab fa-bootstrap"></i> Mobile app Development</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="80"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend Skills -->
+        <div class="skill-category">
+          <h4 class="category-title"><i class="fas fa-server"></i> BACK-END</h4>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fab fa-python"></i> Python</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fas fa-fire"></i> Django</span>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="95"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fab fa-java"></i> Java</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fas fa-database"></i> MySQL</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="80"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fab fa-python"></i> Supabase</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="80"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools & Other -->
+        <div class="skill-category">
+          <h4 class="category-title"><i class="fas fa-tools"></i> TOOLS & MORE</h4>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fab fa-python"></i> Flutter</span>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="75"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fab fa-python"></i> Canvas</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="80"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fab fa-github"></i> Git / GitHub</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="80"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fab fa-react"></i> React / Next.js</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="65"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fas fa-terminal"></i> REST APIs</span>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="75"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span><i class="fab fa-figma"></i> UI/UX Design</span>
+              <span class="skill-percent">60%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="60"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Summary -->
+      <div class="stats-row">
+        <div class="stat-box">
+          <span class="stat-number">12+</span>
+          <span class="stat-label">TECHNOLOGIES</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">PROJECTS</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">2+</span>
+          <span class="stat-label">YEARS CODING</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">∞</span>
+          <span class="stat-label">CURIOSITY</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: PORTFOLIO -->
+    <section class="panel portfolio-section" id="portfolio">
+      <div class="panel-title">
+        <span>03</span>
+        <h3>PROJECT_ARCHIVE</h3>
+      </div>
+      <div class="project-carousel">
+        <div class="project-card">
+          <div class="p-img" style="background-image: url('images/smartstay.jpg');">
+          </div>
+          <div class="p-info">
+            <h4>SMARTSTAY HOTEL</h4>
+            <p>Next-gen hospitality platform featuring AI-integrated guest services and streamlined management.</p>
+            <a href="https://github.com/metthew-t/Maty_Smartstay_Hotel" target="_blank" rel="noopener noreferrer">SEE MY PROJECT</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="p-img" style="background-image: url('images/fairness.jpg');">
+          </div>
+          <div class="p-info">
+            <h4>FAIRNESS TRACKER</h4>
+            <p>A collaborative tool designed to monitor and ensure equitable contribution in group project workflows.</p>
+            <a href="https://github.com/metthew-t/Group-project-fairness-tracker" target="_blank" rel="noopener noreferrer">SEE MY PROJECT</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="p-img" style="background-image: url('images/blog.jpg');"></div>
+          <div class="p-info">
+            <h4>BLOG MANAGEMENT SYSTEM</h4>
+            <p>High-performance Java-based Content Management System for seamless digital storytelling.</p>
+            <a href="https://github.com/metthew-t/Blog_Content_Management_System" target="_blank" rel="noopener noreferrer">SEE MY PROJECT</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="p-img" style="background-image: url('images/lms.jpg');">
+          </div>
+          <div class="p-info">
+            <h4>ONLINE-LMS</h4>
+            <p>Comprehensive platform for managing courses, student progress, and secure payment processing.</p>
+            <a href="https://github.com/metthew-t/Online_Learning_Management_System" target="_blank" rel="noopener noreferrer">SEE MY PROJECT</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="p-img" style="background-image: url('images/calculator.jpg');">
+          </div>
+          <div class="p-info">
+            <h4>CALCULATOR APP</h4>
+            <p>Sleek calculation app featuring a futuristic UI and optimized mathematical logic.</p>
+            <a href="https://github.com/metthew-t/Calculator_App_Project" target="_blank" rel="noopener noreferrer">SEE MY PROJECT</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: CONTACT -->
+    <section class="panel contact-section" id="contact">
+      <div class="panel-title">
+        <span>04</span>
+        <h3>ESTABLISH_UPLINK</h3>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info">
+          <div class="c-item">
+            <i class="fas fa-phone"></i>
+            <span>+251 91 050 4252</span>
+          </div>
+          <div class="c-item">
+            <i class="fas fa-envelope"></i>
+            <span>metthewsteferi@gmail.com</span>
+          </div>
+          <div class="c-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Ethiopia, Oromia, Adama</span>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/metthew-t" target="_blank" rel="noopener noreferrer" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://x.com/Maty_1050" target="_blank" rel="noopener noreferrer" title="X (Twitter)">
+              <i class="fab fa-x-twitter"></i>
+            </a>
+            <a href="https://instagram.com/mathy.t12" target="_blank" rel="noopener noreferrer" title="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/251964247311" target="_blank" rel="noopener noreferrer" title="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form" action="https://formsubmit.co/ajax/metthewsteferi@gmail.com" method="POST">
+          <!-- Hidden Inputs for FormSubmit -->
+          <input type="hidden" name="_subject" value="SYSTEM UPLINK: New Message from Portfolio">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+
+          <input type="text" name="name" placeholder="IDENTITY (Name)" required>
+          <input type="email" name="email" placeholder="FREQUENCY (Email)" required>
+          <textarea name="message" placeholder="TRANSMISSION (Message)" rows="5" required></textarea>
+          <button type="submit" class="neon-btn">SEND TRANSMISSION</button>
+          <p class="quote">"Go slow to go fast." - Viggo Mortensen</p>
+        </form>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- GSAP Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <!-- Main Script -->
+  <script src="assets/js/main.js?v=2"></script>
+</body>
+
+</html>

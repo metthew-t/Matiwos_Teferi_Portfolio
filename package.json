@@ -1,0 +1,25 @@
+{
+  "name": "matiwos-teferi-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website of Matiwos Teferi - Full Stack Developer",
+  "main": "index.js",
+  "scripts": {
+   "compile:sass": "sass --watch scss:assets/css"
+  },
+  "keywords": [
+    "portfolio",
+    "matiwos-teferi",
+    "full-stack",
+    "web-developer",
+    "sass"
+  ],
+  "author": "Matiwos Teferi <metthewsteferi@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "sass": "^1.32.12"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^5.15.3",
+    "bootstrap": "^5.0.0"
+  }
+}
